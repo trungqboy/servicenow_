@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_client_script">
+    <sys_ux_client_script action="DELETE">
+        <controller_preset/>
+        <includes/>
+        <macroponent display_value="Record Default">3daa7e9d6cd532103ff36470b4065c54</macroponent>
+        <name>viewport_gph/initiallyCollapsed</name>
+        <preset/>
+        <required_translations>[]</required_translations>
+        <script><![CDATA[/**
+  * @param {params} params
+  * @param {api} params.api
+  * @param {TransformApiHelpers} params.helpers
+  */
+function evaluateProperty({api, helpers}) {
+	return api.context.props.userPrefs['workspace.showAgentAssist'] != 'true';
+}]]></script>
+        <script_api_version>2.0.0</script_api_version>
+        <sys_class_name>sys_ux_client_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 07:07:34</sys_created_on>
+        <sys_id>35aa7e9df2d53210f0278c22fd4ff955</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>viewport_gph/initiallyCollapsed</sys_name>
+        <sys_package display_value="new " source="x_1870534_new">d3c9fe1d93d532101afe33ddfaba1096</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="new ">d3c9fe1d93d532101afe33ddfaba1096</sys_scope>
+        <sys_update_name>sys_ux_client_script_35aa7e9df2d53210f0278c22fd4ff955</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 07:07:34</sys_updated_on>
+        <target>macroponent</target>
+        <type>transform</type>
+    </sys_ux_client_script>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="new ">d3c9fe1d93d532101afe33ddfaba1096</application>
+        <file_path/>
+        <instance_id>f9cf15bbfba42e501feef633beefdc3a</instance_id>
+        <instance_name>dev314803</instance_name>
+        <name>sys_ux_client_script_35aa7e9df2d53210f0278c22fd4ff955</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_ux_client_script"&gt;&lt;sys_ux_client_script action="INSERT_OR_UPDATE"&gt;&lt;controller_preset/&gt;&lt;includes/&gt;&lt;macroponent display_value="Record Default"&gt;3daa7e9d6cd532103ff36470b4065c54&lt;/macroponent&gt;&lt;name&gt;viewport_gph/initiallyCollapsed&lt;/name&gt;&lt;preset/&gt;&lt;required_translations&gt;[]&lt;/required_translations&gt;&lt;script&gt;&lt;![CDATA[/**
+  * @param {params} params
+  * @param {api} params.api
+  * @param {TransformApiHelpers} params.helpers
+  */
+function evaluateProperty({api, helpers}) {
+	return api.context.props.userPrefs['workspace.showAgentAssist'] != 'true';
+}]]&gt;&lt;/script&gt;&lt;script_api_version&gt;2.0.0&lt;/script_api_version&gt;&lt;sys_class_name&gt;sys_ux_client_script&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-18 07:07:34&lt;/sys_created_on&gt;&lt;sys_id&gt;35aa7e9df2d53210f0278c22fd4ff955&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;viewport_gph/initiallyCollapsed&lt;/sys_name&gt;&lt;sys_package display_value="new " source="x_1870534_new"&gt;d3c9fe1d93d532101afe33ddfaba1096&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="new "&gt;d3c9fe1d93d532101afe33ddfaba1096&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_ux_client_script_35aa7e9df2d53210f0278c22fd4ff955&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-18 07:07:34&lt;/sys_updated_on&gt;&lt;target&gt;macroponent&lt;/target&gt;&lt;type&gt;transform&lt;/type&gt;&lt;/sys_ux_client_script&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-1140841270</payload_hash>
+        <record_name>viewport_gph/initiallyCollapsed</record_name>
+        <reverted_from/>
+        <source>2a2d1a11931132101afe33ddfaba10f8</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by/>
+        <sys_created_on>2025-11-18 04:58:41</sys_created_on>
+        <sys_id>164197d993d932101afe33ddfaba1069</sys_id>
+        <sys_mod_count/>
+        <sys_recorded_at>19a95544be80000000</sys_recorded_at>
+        <sys_updated_by/>
+        <sys_updated_on/>
+        <type>UX Client Script</type>
+        <update_guid>d24197d97cd93210bc140d1fe6f3bd69</update_guid>
+        <update_guid_history>d24197d97cd93210bc140d1fe6f3bd69:-1140841270</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 08:46:24</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_client_script">sys_ux_client_script</sys_db_object>
+        <sys_id>07a820638f51449d8cbd3b89ac6dc089</sys_id>
+        <sys_metadata>35aa7e9df2d53210f0278c22fd4ff955</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>viewport_gph/initiallyCollapsed</sys_name>
+        <sys_package display_value="new " source="x_1870534_new">d3c9fe1d93d532101afe33ddfaba1096</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="new ">d3c9fe1d93d532101afe33ddfaba1096</sys_scope>
+        <sys_scope_delete display_value="">40fa4ecfd6fa415aa7d5bc9839340691</sys_scope_delete>
+        <sys_update_name>sys_ux_client_script_35aa7e9df2d53210f0278c22fd4ff955</sys_update_name>
+        <sys_update_version display_value="sys_ux_client_script_35aa7e9df2d53210f0278c22fd4ff955">164197d993d932101afe33ddfaba1069</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 08:46:24</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

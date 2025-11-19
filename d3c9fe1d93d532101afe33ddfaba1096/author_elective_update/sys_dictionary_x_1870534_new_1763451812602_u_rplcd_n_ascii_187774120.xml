@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_dictionary action="DELETE" element="u_rplcd_n_ascii_187774120" table="x_1870534_new_1763451812602">
+        <active>true</active>
+        <array>false</array>
+        <attributes>edge_encryption_enabled=true,import_attribute_name=氏名又は名称</attributes>
+        <audit>false</audit>
+        <calculation/>
+        <choice>0</choice>
+        <choice_field/>
+        <choice_table/>
+        <column_label>氏名又は名称</column_label>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>u_rplcd_n_ascii_187774120</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <internal_type display_value="String">string</internal_type>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <name>x_1870534_new_1763451812602</name>
+        <next_element/>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_dictionary</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 07:43:22</sys_created_on>
+        <sys_id>f2d24351935932101afe33ddfaba1075</sys_id>
+        <sys_name>氏名又は名称</sys_name>
+        <sys_package display_value="new " source="x_1870534_new">d3c9fe1d93d532101afe33ddfaba1096</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="new ">d3c9fe1d93d532101afe33ddfaba1096</sys_scope>
+        <sys_update_name>sys_dictionary_x_1870534_new_1763451812602_u_rplcd_n_ascii_187774120</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 07:43:22</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_dictionary>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="new ">d3c9fe1d93d532101afe33ddfaba1096</application>
+        <file_path/>
+        <instance_id>f9cf15bbfba42e501feef633beefdc3a</instance_id>
+        <instance_name>dev314803</instance_name>
+        <name>sys_dictionary_x_1870534_new_1763451812602_u_rplcd_n_ascii_187774120</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="u_rplcd_n_ascii_187774120" table="x_1870534_new_1763451812602"><active>true</active><array>false</array><attributes>edge_encryption_enabled=true,import_attribute_name=氏名又は名称</attributes><audit>false</audit><calculation/><choice>0</choice><choice_field/><choice_table/><column_label>氏名又は名称</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>u_rplcd_n_ascii_187774120</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="String">string</internal_type><mandatory>false</mandatory><max_length>40</max_length><name>x_1870534_new_1763451812602</name><next_element/><primary>false</primary><read_only>false</read_only><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-18 07:43:22</sys_created_on><sys_id>f2d24351935932101afe33ddfaba1075</sys_id><sys_name>氏名又は名称</sys_name><sys_package display_value="new " source="x_1870534_new">d3c9fe1d93d532101afe33ddfaba1096</sys_package><sys_policy/><sys_scope display_value="new ">d3c9fe1d93d532101afe33ddfaba1096</sys_scope><sys_update_name>sys_dictionary_x_1870534_new_1763451812602_u_rplcd_n_ascii_187774120</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-18 07:43:22</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+        <payload_hash>-1340975154</payload_hash>
+        <record_name>New 1763451812602.氏名又は名称</record_name>
+        <reverted_from/>
+        <source>2bc9fe1d93d532101afe33ddfaba10c4</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 07:43:23</sys_created_on>
+        <sys_id>c3d24351935932101afe33ddfaba10f7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19a95eb164b0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 07:43:23</sys_updated_on>
+        <type>Dictionary</type>
+        <update_guid>43d24351b9593210fe3c6d79d9e21af6</update_guid>
+        <update_guid_history>43d24351b9593210fe3c6d79d9e21af6:-1340975154</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 07:44:52</sys_created_on>
+        <sys_db_object display_value="" name="sys_dictionary">sys_dictionary</sys_db_object>
+        <sys_id>027305a132ef461e94a6fee32f844969</sys_id>
+        <sys_metadata>f2d24351935932101afe33ddfaba1075</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>氏名又は名称</sys_name>
+        <sys_package display_value="new " source="x_1870534_new">d3c9fe1d93d532101afe33ddfaba1096</sys_package>
+        <sys_parent display_value="">ead24351935932101afe33ddfaba1006</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="new ">d3c9fe1d93d532101afe33ddfaba1096</sys_scope>
+        <sys_scope_delete display_value="">40fa4ecfd6fa415aa7d5bc9839340691</sys_scope_delete>
+        <sys_update_name>sys_dictionary_x_1870534_new_1763451812602_u_rplcd_n_ascii_187774120</sys_update_name>
+        <sys_update_version display_value="sys_dictionary_x_1870534_new_1763451812602_u_rplcd_n_ascii_187774120">c3d24351935932101afe33ddfaba10f7</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 07:44:52</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

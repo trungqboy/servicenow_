@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_screen">
+    <sys_ux_screen action="DELETE">
+        <active>true</active>
+        <app_config display_value="new  App Config">35aa7e9d5ed53210a5ab9911186fac64</app_config>
+        <description/>
+        <disable_auto_reflow>false</disable_auto_reflow>
+        <event_mappings/>
+        <macroponent display_value="Task">d3aa32dd93d532101afe33ddfaba1093</macroponent>
+        <macroponent_config/>
+        <name>Task Record Page</name>
+        <order>100</order>
+        <parent_macroponent display_value="Workspace App Shell">c276387cc331101080d6d3658940ddd2</parent_macroponent>
+        <required_translations>[ ]</required_translations>
+        <rollback_screen/>
+        <screen_condition>table=task</screen_condition>
+        <screen_type display_value="Record">35aa7e9d73d532100daabf9a3569f259</screen_type>
+        <sys_class_name>sys_ux_screen</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 07:07:39</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>63aa32dd93d532101afe33ddfaba10de</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Task Record Page</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="new " source="x_1870534_new">d3c9fe1d93d532101afe33ddfaba1096</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="new ">d3c9fe1d93d532101afe33ddfaba1096</sys_scope>
+        <sys_update_name>sys_ux_screen_63aa32dd93d532101afe33ddfaba10de</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 07:07:39</sys_updated_on>
+    </sys_ux_screen>
+    <sys_translated_text action="DELETE" query="documentkey=63aa32dd93d532101afe33ddfaba10de"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="new ">d3c9fe1d93d532101afe33ddfaba1096</application>
+        <file_path/>
+        <instance_id>f9cf15bbfba42e501feef633beefdc3a</instance_id>
+        <instance_name>dev314803</instance_name>
+        <name>sys_ux_screen_63aa32dd93d532101afe33ddfaba10de</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_screen"><sys_ux_screen action="INSERT_OR_UPDATE"><active>true</active><app_config display_value="new  App Config">35aa7e9d5ed53210a5ab9911186fac64</app_config><description/><disable_auto_reflow>false</disable_auto_reflow><event_mappings/><macroponent display_value="Task">d3aa32dd93d532101afe33ddfaba1093</macroponent><macroponent_config/><name>Task Record Page</name><order>100</order><parent_macroponent display_value="Workspace App Shell">c276387cc331101080d6d3658940ddd2</parent_macroponent><required_translations>[ ]</required_translations><rollback_screen/><screen_condition>table=task</screen_condition><screen_type display_value="Record">35aa7e9d73d532100daabf9a3569f259</screen_type><sys_class_name>sys_ux_screen</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-18 07:07:39</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>63aa32dd93d532101afe33ddfaba10de</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Task Record Page</sys_name><sys_overrides/><sys_package display_value="new " source="x_1870534_new">d3c9fe1d93d532101afe33ddfaba1096</sys_package><sys_policy/><sys_scope display_value="new ">d3c9fe1d93d532101afe33ddfaba1096</sys_scope><sys_update_name>sys_ux_screen_63aa32dd93d532101afe33ddfaba10de</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-18 07:07:39</sys_updated_on></sys_ux_screen><sys_translated_text action="delete_multiple" query="documentkey=63aa32dd93d532101afe33ddfaba10de"/></record_update>]]></payload>
+        <payload_hash>-388722665</payload_hash>
+        <record_name>Task Record Page</record_name>
+        <reverted_from/>
+        <source>2bc9fe1d93d532101afe33ddfaba10c4</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 07:07:39</sys_created_on>
+        <sys_id>2baa32dd93d532101afe33ddfaba10e5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19a95ca60650000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 07:07:39</sys_updated_on>
+        <type>UX Screen</type>
+        <update_guid>27aa32dd55d532107a75a69d5d2db7e4</update_guid>
+        <update_guid_history>27aa32dd55d532107a75a69d5d2db7e4:-388722665</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 08:46:09</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_screen">sys_ux_screen</sys_db_object>
+        <sys_id>03dd6600788941c88c3cb4a0ab7c7bd1</sys_id>
+        <sys_metadata>63aa32dd93d532101afe33ddfaba10de</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Task Record Page</sys_name>
+        <sys_package display_value="new " source="x_1870534_new">d3c9fe1d93d532101afe33ddfaba1096</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="new ">d3c9fe1d93d532101afe33ddfaba1096</sys_scope>
+        <sys_scope_delete display_value="">40fa4ecfd6fa415aa7d5bc9839340691</sys_scope_delete>
+        <sys_update_name>sys_ux_screen_63aa32dd93d532101afe33ddfaba10de</sys_update_name>
+        <sys_update_version display_value="sys_ux_screen_63aa32dd93d532101afe33ddfaba10de">2baa32dd93d532101afe33ddfaba10e5</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 08:46:09</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

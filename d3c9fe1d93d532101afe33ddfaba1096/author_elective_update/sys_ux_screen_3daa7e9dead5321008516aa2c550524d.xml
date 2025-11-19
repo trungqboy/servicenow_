@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_screen">
+    <sys_ux_screen action="DELETE">
+        <active>true</active>
+        <app_config display_value="new  App Config">35aa7e9d5ed53210a5ab9911186fac64</app_config>
+        <description/>
+        <disable_auto_reflow>false</disable_auto_reflow>
+        <event_mappings/>
+        <macroponent display_value="Visualization designer">2d5dcc29c3110110d938e4788940dd8f</macroponent>
+        <macroponent_config/>
+        <name>Visualization Designer Default</name>
+        <order>0</order>
+        <parent_macroponent display_value="Workspace App Shell">c276387cc331101080d6d3658940ddd2</parent_macroponent>
+        <required_translations>[ ]</required_translations>
+        <rollback_screen/>
+        <screen_condition/>
+        <screen_type display_value="Visualization Designer">35aa7e9d80d53210c7835a118cff0c58</screen_type>
+        <sys_class_name>sys_ux_screen</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 07:07:34</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>3daa7e9dead5321008516aa2c550524d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Visualization Designer Default</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="new " source="x_1870534_new">d3c9fe1d93d532101afe33ddfaba1096</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="new ">d3c9fe1d93d532101afe33ddfaba1096</sys_scope>
+        <sys_update_name>sys_ux_screen_3daa7e9dead5321008516aa2c550524d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 07:07:34</sys_updated_on>
+    </sys_ux_screen>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="new ">d3c9fe1d93d532101afe33ddfaba1096</application>
+        <file_path/>
+        <instance_id>f9cf15bbfba42e501feef633beefdc3a</instance_id>
+        <instance_name>dev314803</instance_name>
+        <name>sys_ux_screen_3daa7e9dead5321008516aa2c550524d</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_screen"><sys_ux_screen action="INSERT_OR_UPDATE"><active>true</active><app_config display_value="new  App Config">35aa7e9d5ed53210a5ab9911186fac64</app_config><description/><disable_auto_reflow>false</disable_auto_reflow><event_mappings/><macroponent display_value="Visualization designer">2d5dcc29c3110110d938e4788940dd8f</macroponent><macroponent_config/><name>Visualization Designer Default</name><order>0</order><parent_macroponent display_value="Workspace App Shell">c276387cc331101080d6d3658940ddd2</parent_macroponent><required_translations>[ ]</required_translations><rollback_screen/><screen_condition/><screen_type display_value="Visualization Designer">35aa7e9d80d53210c7835a118cff0c58</screen_type><sys_class_name>sys_ux_screen</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-18 07:07:34</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>3daa7e9dead5321008516aa2c550524d</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Visualization Designer Default</sys_name><sys_overrides/><sys_package display_value="new " source="x_1870534_new">d3c9fe1d93d532101afe33ddfaba1096</sys_package><sys_policy/><sys_scope display_value="new ">d3c9fe1d93d532101afe33ddfaba1096</sys_scope><sys_update_name>sys_ux_screen_3daa7e9dead5321008516aa2c550524d</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-18 07:07:34</sys_updated_on></sys_ux_screen></record_update>]]></payload>
+        <payload_hash>1049327509</payload_hash>
+        <record_name>Visualization Designer Default</record_name>
+        <reverted_from/>
+        <source>2a2d1a11931132101afe33ddfaba10f8</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by/>
+        <sys_created_on>2025-11-18 04:58:41</sys_created_on>
+        <sys_id>482153d993d932101afe33ddfaba1029</sys_id>
+        <sys_mod_count/>
+        <sys_recorded_at>19a95544be80000000</sys_recorded_at>
+        <sys_updated_by/>
+        <sys_updated_on/>
+        <type>UX Screen</type>
+        <update_guid>082153d9d5d93210f94b398dada79129</update_guid>
+        <update_guid_history>082153d9d5d93210f94b398dada79129:1049327509</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 08:45:43</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_screen">sys_ux_screen</sys_db_object>
+        <sys_id>2fb406caf3e948d88c005c9afa823b90</sys_id>
+        <sys_metadata>3daa7e9dead5321008516aa2c550524d</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Visualization Designer Default</sys_name>
+        <sys_package display_value="new " source="x_1870534_new">d3c9fe1d93d532101afe33ddfaba1096</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="new ">d3c9fe1d93d532101afe33ddfaba1096</sys_scope>
+        <sys_scope_delete display_value="">40fa4ecfd6fa415aa7d5bc9839340691</sys_scope_delete>
+        <sys_update_name>sys_ux_screen_3daa7e9dead5321008516aa2c550524d</sys_update_name>
+        <sys_update_version display_value="sys_ux_screen_3daa7e9dead5321008516aa2c550524d">482153d993d932101afe33ddfaba1029</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 08:45:43</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

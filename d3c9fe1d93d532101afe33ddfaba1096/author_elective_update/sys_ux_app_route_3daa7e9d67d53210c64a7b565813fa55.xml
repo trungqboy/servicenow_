@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route">
+    <sys_ux_app_route action="DELETE">
+        <app_config display_value="new  App Config">35aa7e9d5ed53210a5ab9911186fac64</app_config>
+        <description/>
+        <extension_point/>
+        <fields>globalSearchViewConfigId</fields>
+        <icon/>
+        <name>Search</name>
+        <optional_parameters>searchTerm</optional_parameters>
+        <order>0</order>
+        <parent_macroponent display_value="Workspace App Shell">c276387cc331101080d6d3658940ddd2</parent_macroponent>
+        <parent_macroponent_composition_element_id/>
+        <route_type>search</route_type>
+        <screen_type display_value="Search">39aa7e9de0d532109cadf5aa0a4f9355</screen_type>
+        <sys_class_name>sys_ux_app_route</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 07:07:34</sys_created_on>
+        <sys_id>3daa7e9d67d53210c64a7b565813fa55</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Search</sys_name>
+        <sys_package display_value="new " source="x_1870534_new">d3c9fe1d93d532101afe33ddfaba1096</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="new ">d3c9fe1d93d532101afe33ddfaba1096</sys_scope>
+        <sys_update_name>sys_ux_app_route_3daa7e9d67d53210c64a7b565813fa55</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 07:07:34</sys_updated_on>
+    </sys_ux_app_route>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="new ">d3c9fe1d93d532101afe33ddfaba1096</application>
+        <file_path/>
+        <instance_id>f9cf15bbfba42e501feef633beefdc3a</instance_id>
+        <instance_name>dev314803</instance_name>
+        <name>sys_ux_app_route_3daa7e9d67d53210c64a7b565813fa55</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route"><sys_ux_app_route action="INSERT_OR_UPDATE"><app_config display_value="new  App Config">35aa7e9d5ed53210a5ab9911186fac64</app_config><description/><extension_point/><fields>globalSearchViewConfigId</fields><icon/><name>Search</name><optional_parameters>searchTerm</optional_parameters><order>0</order><parent_macroponent display_value="Workspace App Shell">c276387cc331101080d6d3658940ddd2</parent_macroponent><parent_macroponent_composition_element_id/><route_type>search</route_type><screen_type display_value="Search">39aa7e9de0d532109cadf5aa0a4f9355</screen_type><sys_class_name>sys_ux_app_route</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-18 07:07:34</sys_created_on><sys_id>3daa7e9d67d53210c64a7b565813fa55</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Search</sys_name><sys_package display_value="new " source="x_1870534_new">d3c9fe1d93d532101afe33ddfaba1096</sys_package><sys_policy/><sys_scope display_value="new ">d3c9fe1d93d532101afe33ddfaba1096</sys_scope><sys_update_name>sys_ux_app_route_3daa7e9d67d53210c64a7b565813fa55</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-18 07:07:34</sys_updated_on></sys_ux_app_route></record_update>]]></payload>
+        <payload_hash>-145703487</payload_hash>
+        <record_name>Search</record_name>
+        <reverted_from/>
+        <source>2a2d1a11931132101afe33ddfaba10f8</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by/>
+        <sys_created_on>2025-11-18 04:58:41</sys_created_on>
+        <sys_id>e931d3d993d932101afe33ddfaba10d5</sys_id>
+        <sys_mod_count/>
+        <sys_recorded_at>19a95544be80000000</sys_recorded_at>
+        <sys_updated_by/>
+        <sys_updated_on/>
+        <type>UX App Route</type>
+        <update_guid>a931d3d923d93210f4ce54e1713b97d5</update_guid>
+        <update_guid_history>a931d3d923d93210f4ce54e1713b97d5:-145703487</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 08:46:05</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_app_route">sys_ux_app_route</sys_db_object>
+        <sys_id>6c63be64b8c8432fbc6774acdb7937c1</sys_id>
+        <sys_metadata>3daa7e9d67d53210c64a7b565813fa55</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Search</sys_name>
+        <sys_package display_value="new " source="x_1870534_new">d3c9fe1d93d532101afe33ddfaba1096</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="new ">d3c9fe1d93d532101afe33ddfaba1096</sys_scope>
+        <sys_scope_delete display_value="">40fa4ecfd6fa415aa7d5bc9839340691</sys_scope_delete>
+        <sys_update_name>sys_ux_app_route_3daa7e9d67d53210c64a7b565813fa55</sys_update_name>
+        <sys_update_version display_value="sys_ux_app_route_3daa7e9d67d53210c64a7b565813fa55">e931d3d993d932101afe33ddfaba10d5</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 08:46:05</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

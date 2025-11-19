@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="3d23cb51935932101afe33ddfaba10c0" label="yuugyousenngyousosaigamenn" max_length="40" name="x_1870534_new_yuugyousenngyousosaigamenn" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="代理人 郵便番号" max_length="40" name="o" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="番地" max_length="40" name="a" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="代理人 番地" max_length="40" name="y" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="郵便番号" max_length="40" name="v" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="町名・丁目" max_length="40" name="z" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="代表者 フリガナ" max_length="40" name="k" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="法人代理人 フリガナ" max_length="40" name="q" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="代理人 電話番号" max_length="40" name="r" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="法人代理人 氏名" max_length="40" name="w" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="代理人 建物名・部屋番号" max_length="40" name="t" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="代理人 都道府県" max_length="40" name="i" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="代理人 フリガナ" max_length="40" name="p" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="代理人 氏名又は名称" max_length="40" name="l" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="メールアドレス" max_length="40" name="h" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="電話番号" max_length="40" name="d" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="建物名・部屋番号" max_length="40" name="s" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="氏名又は名称" max_length="40" name="n" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="都道府県" max_length="40" name="c" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="携帯電話" max_length="40" name="f" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="市区町村" max_length="40" name="x" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="登録年月日" max_length="40" name="m" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="フリガナ" max_length="40" name="b" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="代理人 市区町村" max_length="40" name="u" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="代表者 氏名" max_length="40" name="j" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="代理人 メールアドレス" max_length="40" name="e" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="FAX番号" max_length="40" name="g" type="string"/>
+    </element>
+</database>

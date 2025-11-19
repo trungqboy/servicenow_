@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="53b4dfd1931d32101afe33ddfaba10eb" label="shinseidata" max_length="40" name="x_1870534_new_shinseidata" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="申請日" max_length="40" name="b" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="申請書の種類" max_length="40" name="a" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="申請情報ID" max_length="40" name="c" type="string"/>
+    </element>
+</database>
